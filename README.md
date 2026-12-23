@@ -1,4 +1,5 @@
 # Umair Shaikh — Personal Portfolio
+https://umair-shaikh-portfolio.vercel.app/
 
 A personal portfolio for Umair Shaikh's SNAI semester project and professional evaluation, built exclusively with **HTML5**, **CSS3**, and **vanilla JavaScript** for static hosting on GitHub Pages.
 
