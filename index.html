@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0908">
+  <meta name="description" content="Personal portfolio of Umair Shaikh — Computer Science (AI & ML) student exploring artificial intelligence, mathematics, software development, and creative digital experiences.">
+  <meta property="og:title" content="Umair Shaikh — Personal Portfolio">
+  <meta property="og:description" content="My name is Umair Shaikh and I study science as an art.">
+  <meta property="og:type" content="website">
+  <title>Umair Shaikh — Personal Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preload" href="assets/fonts/barlow-condensed-bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-medium-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/allura-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" type="module"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <a class="site-nav__link site-nav__link--active" href="#top" aria-current="location">Home</a>
+      <a class="site-nav__link" href="#about">About</a>
+      <a class="site-nav__link" href="#skills">Skills</a>
+      <a class="site-nav__link" href="#projects">Projects</a>
+      <a class="site-nav__link" href="#hackathons">Hackathons</a>
+      <a class="site-nav__link" href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main-content">
+    <div class="journey">
+      <div class="journey__viewport">
+        <section class="opening" aria-labelledby="introduction">
+          <div class="opening__composition">
+            <canvas class="opening__water" aria-hidden="true"></canvas>
+            <canvas class="opening__koi" aria-hidden="true"></canvas>
+            <div class="koi koi--black" aria-hidden="true">
+              <div class="koi__entrance">
+                <img class="koi__image" src="assets/images/koi-black.png" alt="" width="1024" height="1536" fetchpriority="high">
+              </div>
+            </div>
+            <div class="koi koi--white" aria-hidden="true">
+              <div class="koi__entrance">
+                <img class="koi__image" src="assets/images/koi-white.png" alt="" width="1024" height="1536" fetchpriority="high">
+              </div>
+            </div>
+            <h1 class="introduction" id="introduction">
+              <span class="introduction__line"><span class="introduction__italic">My name is</span> <strong class="introduction__display">UMAIR SHAIKH</strong></span>
+              <span class="introduction__line"><span class="introduction__italic">and I study</span> <strong class="introduction__display introduction__science">SCIENCE</strong> <span class="introduction__cursive">as an art.</span></span>
+            </h1>
+          </div>
+          <span class="scroll-cue" aria-hidden="true">
+            <span class="scroll-cue__label">Scroll</span>
+            <span class="scroll-cue__line"></span>
+          </span>
+        </section>
+        <section class="horizon" id="philosophy" aria-labelledby="philosophy-heading">
+          <div class="horizon__shade" aria-hidden="true"></div>
+          <div class="horizon__art" aria-hidden="true">
+            <div class="horizon__atmosphere"></div>
+            <img class="horizon__image" src="assets/images/Silver%20Photon%20Rings%20Around%20a%20Black%20Hole.png" alt="" width="1672" height="941" decoding="async">
+            <div class="horizon__ring"></div>
+            <div class="horizon__core"></div>
+          </div>
+          <canvas class="horizon__particles" aria-hidden="true"></canvas>
+          <div class="horizon__copy">
+            <h2 id="philosophy-heading">
+              <span class="horizon__display">SCIENCE</span>
+              <span class="horizon__cursive">as an art.</span>
+            </h2>
+          </div>
+        </section>
+        <button class="motion-toggle" type="button" aria-pressed="false" hidden>Pause Motion</button>
+      </div>
+    </div>
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about__inner">
+        <figure class="about__media">
+          <div class="about__mist" aria-hidden="true"></div>
+          <div class="about__rings" aria-hidden="true">
+            <div class="about__ring about__ring--outer">
+              <div class="about__ring-track"></div>
+            </div>
+            <div class="about__ring about__ring--inner">
+              <div class="about__ring-track"></div>
+            </div>
+          </div>
+          <div class="about__stage">
+            <img class="about__artwork" src="assets/images/Celestial%20Katana%20with%20Burgundy%20Spider%20Lily.png" alt="Illustration of a monochrome celestial katana entwined with a burgundy spider lily" width="1024" height="1536" loading="lazy" decoding="async">
+            <div class="about__glint" aria-hidden="true">
+              <div class="about__glint-reveal"></div>
+              <div class="about__glint-shimmer"></div>
+            </div>
+          </div>
+          <canvas class="about__petals" aria-hidden="true"></canvas>
+        </figure>
+        <div class="about__content">
+          <h2 class="about__heading" id="about-heading">
+            <span class="about__display">ABOUT</span>
+            <span class="about__cursive">me.</span>
+          </h2>
+          <div class="about__body">
+            <p class="about__paragraph">I'm Umair Shaikh, currently pursuing a B.Tech in Computer Science with a specialization in Artificial Intelligence and Machine Learning at Newton School of Technology.</p>
+            <p class="about__paragraph">My interests lie in artificial intelligence, mathematics, software development, and the intersection of science and art. I enjoy understanding how things work from first principles, exploring emerging technologies, and building creative digital experiences that combine technical knowledge with artistic expression.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="skills" id="skills" aria-labelledby="skills-heading">
+      <div class="skills__bridge" aria-hidden="true"></div>
+      <div class="skills__inner">
+        <header class="skills__header">
+          <h2 class="skills__heading" id="skills-heading">
+            <span class="skills__display">TECHNICAL</span>
+            <span class="skills__cursive">skills.</span>
+          </h2>
+        </header>
+        <div class="constellation">
+          <canvas class="constellation__canvas" aria-hidden="true"></canvas>
+          <div class="constellation__cluster constellation__cluster--dev">
+            <h3 class="constellation__title">Development</h3>
+            <ul class="constellation__list">
+              <li class="constellation__node constellation__node--python" data-skill="python" data-depth="0.95" data-accent="burgundy" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3c-3.2 0-3.8 1.4-3.8 3.1V8.5h4.8v1.3H6.7C4.7 9.8 3.5 11.2 3.5 13.8s1.1 4 3.2 4h1.6v-2c0-1.9 1.4-3.2 3.4-3.2h4c1.4 0 2.5-1 2.5-2.4V6.1C18.2 4.2 15.8 3 12 3Z"/>
+                    <path d="M12 21c3.2 0 3.8-1.4 3.8-3.1v-2.4H11v-1.3h6.3c2 0 3.2-1.4 3.2-4s-1.1-4-3.2-4h-1.6v2c0 1.9-1.4 3.2-3.4 3.2h-4c-1.4 0-2.5 1-2.5 2.4v4.1C5.8 19.8 8.2 21 12 21Z"/>
+                    <circle cx="10.2" cy="5.8" r="0.7" fill="currentColor" stroke="none"/>
+                    <circle cx="13.8" cy="18.2" r="0.7" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span>Python</span>
+                </span>
+              </li>
+              <li class="constellation__node constellation__node--html" data-skill="html" data-depth="0.65" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label constellation__label--above">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 5l-3 14"/>
+                  </svg>
+                  <span>HTML</span>
+                </span>
+              </li>
+              <li class="constellation__node constellation__node--css" data-skill="css" data-depth="0.8" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 5c-1.7 0-2.4.9-2.4 2.3v2.4c0 1.2-.8 2.1-2.1 2.3 1.3.2 2.1 1.1 2.1 2.3v2.4C6.6 18.1 7.3 19 9 19M15 5c1.7 0 2.4.9 2.4 2.3v2.4c0 1.2.8 2.1 2.1 2.3-1.3.2-2.1 1.1-2.1 2.3v2.4c0 1.4-.7 2.3-2.4 2.3"/>
+                  </svg>
+                  <span>CSS</span>
+                </span>
+              </li>
+              <li class="constellation__node constellation__node--ai-web" data-skill="ai-web" data-depth="0.7" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m11.5 3 1.5 4.2L17.2 8.7 13 10.2 11.5 14.4 10 10.2 5.8 8.7 10 7.2 11.5 3Z"/>
+                    <path d="m18.2 13.8.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8.8-2.1Z"/>
+                  </svg>
+                  <span>AI-assisted web development</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+          <div class="constellation__cluster constellation__cluster--fundamentals">
+            <h3 class="constellation__title">Developer fundamentals</h3>
+            <ul class="constellation__list">
+              <li class="constellation__node constellation__node--version-control" data-skill="version-control" data-depth="0.9" data-accent="burgundy" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label constellation__label--above">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="7" cy="6" r="2.1"/>
+                    <circle cx="7" cy="18" r="2.1"/>
+                    <circle cx="17" cy="9" r="2.1"/>
+                    <path d="M7 8.1v7.8M17 11.1c0 3.4-4.2 3.9-10 3.9"/>
+                  </svg>
+                  <span>Version control</span>
+                </span>
+              </li>
+              <li class="constellation__node constellation__node--bash" data-skill="bash" data-depth="0.6" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label constellation__label--above">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="4.5" width="18" height="15" rx="2"/>
+                    <path d="m7.5 9.5 3 2.5-3 2.5M12.5 14.5h4"/>
+                  </svg>
+                  <span>Bash scripting</span>
+                </span>
+              </li>
+              <li class="constellation__node constellation__node--cli" data-skill="cli" data-depth="0.75" tabindex="0">
+                <span class="constellation__star" aria-hidden="true"></span>
+                <span class="constellation__label">
+                  <svg class="constellation__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m5.5 7 5.5 5-5.5 5M12 17h7"/>
+                  </svg>
+                  <span>Command-line proficiency</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="skills__tools" aria-labelledby="tools-heading">
+          <h3 class="skills__tools-heading" id="tools-heading">Tools I Use</h3>
+          <ul class="skills__tools-list">
+            <li class="skills__tool">
+              <svg class="skills__tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 3 9 9-9 9-9-9 9-9Z"/>
+                <circle cx="12" cy="9" r="1.4"/>
+                <circle cx="12" cy="15.5" r="1.4"/>
+                <circle cx="15.5" cy="12" r="1.4"/>
+                <path d="M12 10.4v3.7M13 10l1.5 1.1"/>
+              </svg>
+              <span>Git</span>
+            </li>
+            <li class="skills__tool">
+              <svg class="skills__tool-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.6c-2.64.57-3.2-1.12-3.2-1.12-.43-1.1-1.06-1.39-1.06-1.39-.86-.6.07-.58.07-.58.95.07 1.46.98 1.46.98.85 1.45 2.22 1.03 2.77.79.09-.61.33-1.03.6-1.27-2.1-.24-4.32-1.05-4.32-4.68 0-1.03.37-1.88.98-2.54-.1-.24-.42-1.21.09-2.52 0 0 .8-.25 2.61.97a9.1 9.1 0 0 1 4.76 0c1.81-1.22 2.61-.97 2.61-.97.51 1.31.19 2.28.09 2.52.61.66.98 1.51.98 2.54 0 3.64-2.22 4.44-4.34 4.67.34.3.65.88.65 1.77v2.62c0 .26.17.55.66.46A9.5 9.5 0 0 0 12 2.5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </li>
+            <li class="skills__tool">
+              <svg class="skills__tool-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16.5 3.5 20 5.2v13.6l-3.5 1.7-8.2-7.5-3.8 2.9-1.5-1V9.1l1.5-1 3.8 2.9 8.2-7.5Z"/>
+                <path d="M16.5 7.2v9.6L10.8 12l5.7-4.8Z"/>
+              </svg>
+              <span>VS Code</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="projects" id="projects" aria-labelledby="projects-heading">
+      <div class="projects__backdrop" aria-hidden="true">
+        <canvas class="projects__canvas"></canvas>
+      </div>
+      <div class="projects__bridge" aria-hidden="true"></div>
+      <div class="projects__inner">
+        <header class="projects__header">
+          <h2 class="projects__heading" id="projects-heading">
+            <span class="projects__display">SELECTED</span>
+            <span class="projects__cursive">works.</span>
+          </h2>
+        </header>
+        <div class="projects__list">
+          <article class="project project--shelf" aria-labelledby="project-shelf-sync">
+            <div class="project__media">
+              <div class="project__ambient" aria-hidden="true"></div>
+              <div class="project__window">
+                <div class="project__chrome" aria-hidden="true">
+                  <span class="project__dots"><span></span><span></span><span></span></span>
+                  <span class="project__chrome-label">01 / shelf-sync</span>
+                </div>
+                <div class="project__frame">
+                  <img class="project__artwork" src="assets/images/shelf-sync-preview.webp" alt="Shelf Sync location-based online store showing product discovery, city inventory filtering and shopping cart" width="1280" height="704" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">01</span>
+              <h3 class="project__title" id="project-shelf-sync">Shelf Sync</h3>
+              <div class="project__rule" aria-hidden="true"></div>
+              <p class="project__description">A location-based online store with product discovery, inventory filtering and a shopping cart.</p>
+              <ul class="project__stack"><!-- Add verified stack items: <li>...</li> --></ul>
+              <div class="project__links">
+                <a class="project__link" href="https://github.com/MehulNegi/Shelf-Sync" target="_blank" rel="noopener noreferrer" aria-label="View Shelf Sync repository on GitHub (opens in a new tab)">
+                  <span>View Repository</span>
+                  <svg class="project__link-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 11 11 5M6 5h5v5"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project project--reverse project--ciel" aria-labelledby="project-cosmos">
+            <div class="project__media">
+              <div class="project__ambient" aria-hidden="true"></div>
+              <div class="project__window">
+                <div class="project__chrome" aria-hidden="true">
+                  <span class="project__dots"><span></span><span></span><span></span></span>
+                  <span class="project__chrome-label">02 / cosmos</span>
+                </div>
+                <div class="project__frame">
+                  <img class="project__artwork" src="assets/images/Celestial%20Glass%20Companion.png" alt="Luminous glass sphere wrapped in silver orbital rings and burgundy-accented blossoms" width="1200" height="800" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">02</span>
+              <h3 class="project__title" id="project-cosmos">Cosmos</h3>
+              <div class="project__rule" aria-hidden="true"></div>
+              <p class="project__description">An AI companion.</p>
+              <ul class="project__stack"><!-- Add verified stack items: <li>...</li> --></ul>
+              <div class="project__links"><!-- Add verified links: <a class="project__link" href="...">...</a> --></div>
+            </div>
+          </article>
+          <article class="project project--fraud" aria-labelledby="project-fraud-detection">
+            <div class="project__media">
+              <div class="project__ambient" aria-hidden="true"></div>
+              <div class="project__window">
+                <div class="project__chrome" aria-hidden="true">
+                  <span class="project__dots"><span></span><span></span><span></span></span>
+                  <span class="project__chrome-label">03 / fraud-detection</span>
+                </div>
+                <div class="project__frame">
+                  <img class="project__artwork" src="assets/images/fraud-detection-report.png" alt="Credit card fraud detection experiment summary showing 699,960 training transactions, 1.67% fraud rate and LightGBM/XGBoost workflow" width="1536" height="1024" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">03</span>
+              <h3 class="project__title" id="project-fraud-detection">Kaggle Fraud Detection</h3>
+              <div class="project__rule" aria-hidden="true"></div>
+              <p class="project__description">A machine learning project focused on identifying fraudulent transactions.</p>
+              <ul class="project__stack"><!-- Add verified stack items: <li>...</li> --></ul>
+              <div class="project__links">
+                <a class="project__link" href="https://www.kaggle.com/competitions/playground-series-s6e11" target="_blank" rel="noopener noreferrer" aria-label="View Kaggle Fraud Detection competition (opens in a new tab)">
+                  <span>View Competition</span>
+                  <svg class="project__link-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 11 11 5M6 5h5v5"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project project--reverse project--attrition" aria-labelledby="project-attrition">
+            <div class="project__media">
+              <div class="project__ambient" aria-hidden="true"></div>
+              <div class="project__window">
+                <div class="project__chrome" aria-hidden="true">
+                  <span class="project__dots"><span></span><span></span><span></span></span>
+                  <span class="project__chrome-label">04 / attrition-prediction</span>
+                </div>
+                <div class="project__frame">
+                  <img class="project__artwork" src="assets/images/employee-attrition-report.png" alt="Employee attrition prediction submission results showing CatBoost achieving 0.83689 public ROC AUC" width="1536" height="1024" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="project__index" aria-hidden="true">04</span>
+              <h3 class="project__title" id="project-attrition">Employee Attrition Prediction</h3>
+              <div class="project__rule" aria-hidden="true"></div>
+              <p class="project__description">A machine learning project exploring employee attrition prediction, achieving a verified public ROC AUC of 0.83689 using CatBoost.</p>
+              <ul class="project__stack"><!-- Add verified stack items: <li>...</li> --></ul>
+              <div class="project__links">
+                <a class="project__link" href="https://www.kaggle.com/competitions/playground-series-s6e12" target="_blank" rel="noopener noreferrer" aria-label="View Employee Attrition Prediction competition on Kaggle (opens in a new tab)">
+                  <span>View Competition</span>
+                  <svg class="project__link-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 11 11 5M6 5h5v5"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+          <article class="project project--lucent" aria-labelledby="project-lucent">
+            <div class="project__media">
+              <div class="project__ambient" aria-hidden="true"></div>
+              <div class="project__window">
+                <div class="project__chrome" aria-hidden="true">
+                  <span class="project__dots"><span></span><span></span><span></span></span>
+                  <span class="project__chrome-label">05 / lucent</span>
+                </div>
+                <div class="project__frame">
+                  <img class="project__artwork" src="assets/images/Lucent%20Quadratic%20Function%20Visualizer.png" alt="Lucent concept preview displaying a quadratic function visualizer with parabola plot, coordinate pairs and vertex analysis" width="1536" height="1024" loading="lazy" decoding="async">
+                </div>
+              </div>
+            </div>
+            <div class="project__info">
+              <span class="project__meta">
+                <span class="project__index" aria-hidden="true">05</span>
+                <span class="project__status">Concept in Development</span>
+              </span>
+              <h3 class="project__title" id="project-lucent">
+                <span>Lucent</span>
+                <span class="project__subtitle">Mathematics Visualizer</span>
+              </h3>
+              <div class="project__rule" aria-hidden="true"></div>
+              <p class="project__description">An interactive mathematics visualization and learning platform concept in development.</p>
+              <ul class="project__stack"><!-- Add verified stack items: <li>...</li> --></ul>
+              <div class="project__links"><!-- Add verified links: <a class="project__link" href="...">...</a> --></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="hackathons" id="hackathons" aria-labelledby="hackathons-heading">
+      <div class="hackathons__bridge" aria-hidden="true"></div>
+      <div class="hackathons__inner">
+        <header class="hackathons__header">
+          <h2 class="hackathons__heading" id="hackathons-heading">
+            <span class="hackathons__display">HACKATHON</span>
+            <span class="hackathons__cursive">participation.</span>
+          </h2>
+        </header>
+        <div class="hackathons__grid">
+          <article class="certificate" aria-labelledby="cert-hacktoberfest">
+            <div class="certificate__stage">
+              <div class="certificate__ambient" aria-hidden="true"></div>
+              <button
+                class="certificate__trigger"
+                type="button"
+                data-title="Hacktoberfest Hack Day Bengaluru × Devforge"
+                data-meta="Newton School of Technology — 30 October 2026 — Certificate of Attendance"
+                aria-label="Enlarge Hacktoberfest Hack Day Bengaluru × Devforge certificate"
+              >
+                <span class="certificate__mat">
+                  <img
+                    class="certificate__image"
+                    src="assets/images/hacktoberfest-2026.webp"
+                    alt="Hacktoberfest 2026 Certificate of Attendance issued to Umair Shaikh for attending Hacktoberfest Hack Day Bengaluru x Devforge by Newton School of Technology on October 30, 2026"
+                    width="1280"
+                    height="905"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <span class="certificate__zoom" aria-hidden="true">Enlarge</span>
+              </button>
+            </div>
+            <div class="certificate__info">
+              <div class="certificate__meta-row">
+                <span class="certificate__index" aria-hidden="true">01</span>
+                <span class="certificate__credential">Certificate of Attendance</span>
+              </div>
+              <h3 class="certificate__title" id="cert-hacktoberfest">Hacktoberfest Hack Day Bengaluru × Devforge</h3>
+              <p class="certificate__details">
+                <span class="certificate__organizer">Newton School of Technology</span>
+                <time class="certificate__date" datetime="2026-10-30">30 October 2026</time>
+              </p>
+            </div>
+          </article>
+          <article class="certificate" aria-labelledby="cert-build-bengaluru">
+            <div class="certificate__stage">
+              <div class="certificate__ambient" aria-hidden="true"></div>
+              <button
+                class="certificate__trigger"
+                type="button"
+                data-title="Build Bengaluru Hackathon 2.0"
+                data-meta="Powered by HackBriven — 21–22 November 2026 — Certificate of Participation"
+                aria-label="Enlarge Build Bengaluru Hackathon 2.0 certificate"
+              >
+                <span class="certificate__mat">
+                  <img
+                    class="certificate__image"
+                    src="assets/images/build-bengaluru-2026.webp"
+                    alt="Build Bengaluru 2.0 Hackathon Certificate of Participation issued to Umair Shaikh for participating on 21–22 November, powered by HackBriven"
+                    width="1600"
+                    height="1067"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </span>
+                <span class="certificate__zoom" aria-hidden="true">Enlarge</span>
+              </button>
+            </div>
+            <div class="certificate__info">
+              <div class="certificate__meta-row">
+                <span class="certificate__index" aria-hidden="true">02</span>
+                <span class="certificate__credential">Certificate of Participation</span>
+              </div>
+              <h3 class="certificate__title" id="cert-build-bengaluru">Build Bengaluru Hackathon 2.0</h3>
+              <p class="certificate__details">
+                <span class="certificate__organizer">Powered by HackBriven</span>
+                <time class="certificate__date" datetime="2026-11-21">21–22 November 2026</time>
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="connect" id="contact" aria-labelledby="connect-heading">
+      <div class="connect__lighting" aria-hidden="true"></div>
+      <canvas class="connect__canvas" aria-hidden="true"></canvas>
+      <div class="connect__bridge" aria-hidden="true"></div>
+      <div class="connect__inner">
+        <h2 class="connect__heading" id="connect-heading">
+          <span class="connect__display">LET'S</span>
+          <span class="connect__cursive">connect.</span>
+        </h2>
+        <div class="connect__controls">
+          <div class="connect__group connect__resume" id="resume" aria-label="Résumé">
+            <a class="connect__button" href="assets/resume/Umair_Shaikh_Resume_v2.pdf" target="_blank" rel="noopener noreferrer" aria-label="View Umair Shaikh's résumé PDF in a new tab">
+              <span>View Résumé</span>
+              <svg class="connect__button-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 11 11 5M6 5h5v5"/>
+              </svg>
+            </a>
+            <a class="connect__button connect__button--subtle" href="assets/resume/Umair_Shaikh_Resume_v2.pdf" download="Umair_Shaikh_Resume_v2.pdf" aria-label="Download Umair Shaikh's résumé PDF">
+              <span>Download Résumé</span>
+              <svg class="connect__button-icon connect__button-icon--download" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M8 2.5v8M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/>
+              </svg>
+            </a>
+          </div>
+          <nav class="connect__group connect__links" aria-label="Contact links">
+            <a class="connect__link" href="mailto:umairshaikh1406@gmail.com" aria-label="Email Umair Shaikh">
+              <svg class="connect__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m4 7 8 6 8-6"/>
+              </svg>
+              <span>Email</span>
+            </a>
+            <a class="connect__link" href="https://github.com/umairkai" target="_blank" rel="noopener noreferrer" aria-label="Umair Shaikh on GitHub (opens in a new tab)">
+              <svg class="connect__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.5a9.5 9.5 0 0 0-3 18.5c.48.09.65-.2.65-.46v-1.6c-2.64.57-3.2-1.12-3.2-1.12-.43-1.1-1.06-1.39-1.06-1.39-.86-.6.07-.58.07-.58.95.07 1.46.98 1.46.98.85 1.45 2.22 1.03 2.77.79.09-.61.33-1.03.6-1.27-2.1-.24-4.32-1.05-4.32-4.68 0-1.03.37-1.88.98-2.54-.1-.24-.42-1.21.09-2.52 0 0 .8-.25 2.61.97a9.1 9.1 0 0 1 4.76 0c1.81-1.22 2.61-.97 2.61-.97.51 1.31.19 2.28.09 2.52.61.66.98 1.51.98 2.54 0 3.64-2.22 4.44-4.34 4.67.34.3.65.88.65 1.77v2.62c0 .26.17.55.66.46A9.5 9.5 0 0 0 12 2.5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a class="connect__link" href="https://www.linkedin.com/in/umair-shaikh-33ab68240/" target="_blank" rel="noopener noreferrer" aria-label="Umair Shaikh on LinkedIn (opens in a new tab)">
+              <svg class="connect__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3.5" y="3.5" width="17" height="17" rx="2.5"/>
+                <path d="M8 10.5v6M8 7.5v.01M12 16.5v-6M12 12.8c0-1.5 1.1-2.5 2.4-2.5s2.1 1 2.1 2.5v3.7"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__name">Umair Shaikh</span>
+      <a class="footer__top" href="#top">
+        <span>Back to Top</span>
+        <svg class="footer__top-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 13V3M4 7l4-4 4 4"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox__panel">
+      <div class="lightbox__bar">
+        <div class="lightbox__caption">
+          <h3 class="lightbox__title" id="lightbox-title"></h3>
+          <p class="lightbox__meta"></p>
+        </div>
+        <button class="lightbox__close" type="button" aria-label="Close enlarged certificate">
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+            <path d="M3 3l10 10M13 3L3 13"/>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox__frame">
+        <img class="lightbox__image" src="data:," alt="">
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
